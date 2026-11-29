@@ -8,7 +8,7 @@
 -- script gives the Land order itself, aimed at the carrier's component 0, which starts the
 -- landing's cutaway at once.
 --
--- Without `world.set_escort_marker`, in an OpenReliant that can't show the marker away from an
+-- Without `world.set_escort_point`, in an OpenReliant that can't show the marker away from an
 -- object, the script lets the landing go as in the game. It does so too in the first part of
 -- mission 25, where the 45th lands its Kamovs on the Yamato before it flies out again.
 
@@ -39,7 +39,7 @@ local answer_wait = 6
 -- Whether this OpenReliant can show the marker away from an object.
 local has_marker = (function()
     local ok, found = pcall(function()
-        return world.set_escort_marker
+        return world.set_escort_point
     end)
     return ok and found ~= nil
 end)()
@@ -115,7 +115,7 @@ end
 -- Ends the approach: the marker goes, and the objective takes `state`.
 local function stop(state)
     if approach ~= nil then
-        world.set_escort_marker(nil)
+        world.set_escort_point(nil)
         if approach.objective then
             world.set_objective(approach.objective, state)
         end
@@ -128,7 +128,7 @@ local function start(carrier)
     if approach == nil then
         return false
     end
-    world.set_escort_marker(carrier, approach.offset, approach.turn)
+    world.set_escort_point(carrier, approach.offset, approach.turn)
     approach.objective = objectiveNumber()
     if approach.objective then
         world.set_objective(approach.objective, "current")
