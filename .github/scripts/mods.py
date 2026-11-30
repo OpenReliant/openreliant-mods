@@ -48,6 +48,9 @@ SOURCES = ROOT / "sources"
 # The pictures a mod's page can show.
 PICTURES = (".png", ".jpg", ".jpeg", ".webp")
 EXTERNAL = ROOT / "external"
+# Who reviews which files. A mod's owners there, other than the owners of everything, are the
+# people who contributed it.
+CODEOWNERS = ROOT / ".github" / "CODEOWNERS"
 REPOSITORY = "OpenReliant/openreliant-mods"
 SITE_URL = "https://mods.openreliant.space/"
 
@@ -252,6 +255,11 @@ class Mod:
         return [path for path in sorted(self.files.rglob("*")) if path.is_file() and path.stat().st_size < 1024
                 and path.read_bytes().startswith(b"version https://git-lfs.github.com/spec/")]
 
+    def contributors(self) -> list[str]:
+        """The GitHub names of the people who contributed it: the owners CODEOWNERS gives its
+        folder, or for an artist's mod, their ini file, without the owners of everything."""
+        return contributors_of(self.artist.ini if self.artist else f"{self.path}/mod.ini")
+
     def source_page(self) -> str:
         """For an artist's mod, its folder in their repository at the pinned commit."""
         assert self.artist is not None
@@ -386,6 +394,38 @@ def problems(root: Category) -> list[str]:
             found.append(f"{mod.path}: {seen[mod.id]} has the same name, and a mod's name must be its own")
         seen.setdefault(mod.id, mod.path)
     return found
+
+
+@functools.cache
+def code_owners() -> list[tuple[re.Pattern[str], list[str]]]:
+    """The lines of CODEOWNERS, each as the paths it matches and its owners' GitHub names; none if
+    the file is missing."""
+    found = []
+    for line in CODEOWNERS.read_text(encoding="utf-8").splitlines() if CODEOWNERS.exists() else []:
+        if words := line.partition("#")[0].split():
+            found.append((owned_paths(words[0]), [owner.removeprefix("@") for owner in words[1:]]))
+    return found
+
+
+def owned_paths(pattern: str) -> re.Pattern[str]:
+    """The paths a CODEOWNERS pattern matches, from the repository's top. As in a .gitignore, a
+    pattern with a slash before its end starts at the top, one that ends in a slash matches
+    everything in that folder, and `*` stops at a slash where `**` doesn't."""
+    anchored = "/" in pattern.rstrip("/")
+    parts = [".*" if part == "**" else "[^/]*" if part == "*" else re.escape(part) for part in re.split(r"(\*\*|\*)", pattern.strip("/"))]
+    inside = "/.*" if pattern.endswith("/") else "(/.*)?" if not pattern.endswith("*") else ""
+    return re.compile(("" if anchored else "(.*/)?") + "".join(parts) + inside)
+
+
+def owners_of(path: str) -> list[str]:
+    """The owners of the file at `path`: those of the last line of CODEOWNERS that matches it."""
+    return next((owners for paths, owners in reversed(code_owners()) if paths.fullmatch(path)), [])
+
+
+def contributors_of(path: str) -> list[str]:
+    """The owners of the file at `path` who don't own everything, which the `*` line gives."""
+    everything = next((owners for paths, owners in code_owners() if paths.pattern == owned_paths("*").pattern), [])
+    return [owner for owner in owners_of(path) if owner not in everything]
 
 
 def git(*arguments: str) -> str:

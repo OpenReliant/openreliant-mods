@@ -3,6 +3,8 @@
 # The last matching line wins, so each mod's line names the maintainer as well as its author.
 # An owner needs write access to this repository: GitHub ignores a line whose owner lacks it.
 # When you add a mod of your own, add its folders here in the same pull request.
+#
+# A rule on main requires a pull request, with the approval of an owner of each file it changes.
 
 * @vdmkenny
 
@@ -18,6 +20,10 @@
 # LordBlacksun's mods.
 /mods/gameplay/homing-screamers/ @LordBlacksun @vdmkenny
 /sources/homing-screamers/ @LordBlacksun @vdmkenny
+
+# The artists' pins have no owner, so that the Dependabot workflow can merge a pull request that
+# only moves a pin: the rule on main asks for an owner's approval of every file that has one.
+/external/*
 
 # How the collection lists KonCyptFysh's art packs. The packs are in his own repository.
 /external/koncyptfysh.ini @KonCyptFysh @vdmkenny

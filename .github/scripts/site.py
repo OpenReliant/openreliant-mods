@@ -1,7 +1,7 @@
 """Writes the mods' site into site/: the index page, which browses the mods by category, with each
 mod's thumbnail, name, version, author, what it needs, its description and the download of its
-latest release; a page for each mod, mods/<mod>/, with its pictures, what it is, its download, its
-total downloads and its releases; updates/, every mod's releases, newest first; mods.json, the
+latest release; a page for each mod, mods/<mod>/, with its pictures, what it is, who made it, its
+download, its total downloads and its releases; updates/, every mod's releases, newest first; mods.json, the
 released mods as data, which OpenReliant's GET MODS screen reads to list and install them from the
 game; and sitemap.xml and robots.txt for search engines.
 
@@ -97,6 +97,8 @@ a { color: var(--accent); text-underline-offset: 2px; }
 .where a:hover { color: var(--accent); }
 .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .badge { font-family: var(--display); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 10px; border: 1px solid var(--card-edge); color: var(--muted); background: #0b0e15; }
+.badge a { color: inherit; }
+.badge a:hover { color: var(--accent); }
 .badge.version { color: var(--accent); border-color: var(--accent-dim); }
 .description { margin: 0 0 18px; overflow-wrap: anywhere; color: #cfd3dd; }
 .download {
@@ -491,11 +493,11 @@ def card(mod, by_path: dict[str, Category], release: dict | None, updated: str, 
 
 
 def badges_of(mod, release: dict | None, updated: str) -> str:
-    """Its version, its author, the OpenReliant it needs and when it was last updated, as badges,
+    """Its version, its author (`by_of`), the OpenReliant it needs and when it was last updated, as badges,
     and a note where it needs an OpenReliant newer than the latest release."""
     text = html.escape
     badges = [f'<span class="badge version">Version {text(mod.version)}</span>' if mod.version else "",
-              f'<span class="badge">by {text(mod.author)}</span>' if mod.author else "",
+              f'<span class="badge">by {by}</span>' if (by := by_of(mod)) else "",
               f'<span class="badge">Needs OpenReliant {text(mod.needs)}</span>' if mod.needs else "",
               f'<span class="badge">Updated {text(updated[:10])}</span>' if updated else ""]
     return "".join(badges) + waiting_badge(mod, release)
@@ -512,6 +514,17 @@ def waiting_of(mod, release: dict | None) -> str:
     """The waiting note as a mod's page shows it, in a row of its own."""
     badge = waiting_badge(mod, release)
     return f'<div class="badges">{badge}</div>' if badge else ""
+
+
+def by_of(mod) -> str:
+    """Its author, as a link to the GitHub profile of the person who contributed it. Where several
+    people did, or its manifest names no author, their GitHub names follow as links instead."""
+    text = html.escape
+    profiles = [(name, f"https://github.com/{name}") for name in mod.contributors()]
+    if mod.author and len(profiles) == 1:
+        return f'<a href="{text(profiles[0][1])}">{text(mod.author)}</a>'
+    names = ", ".join(f'<a href="{text(address)}">{text(name)}</a>' for name, address in profiles)
+    return f"{text(mod.author)} ({names})" if mod.author and names else text(mod.author) or names
 
 
 def links_of(mod) -> str:
@@ -571,7 +584,7 @@ def history(mod, releases: list[dict]) -> str:
 
 
 def mod_page(mod, by_path: dict[str, Category], release: dict | None, releases: list[dict], updated: str, built: str) -> str:
-    """A mod's own page: its pictures; what it is and what it needs; its download and its total
+    """A mod's own page: its pictures; what it is, who made it and what it needs; its download and its total
     downloads; its artist's notes; how to install it; and its releases."""
     text = html.escape
     base = "../../"
@@ -596,8 +609,8 @@ def mod_page(mod, by_path: dict[str, Category], release: dict | None, releases: 
     facts = []
     if mod.version:
         facts.append(("Version", text(mod.version)))
-    if mod.author:
-        facts.append(("By", text(mod.author)))
+    if by := by_of(mod):
+        facts.append(("By", by))
     if mod.needs:
         facts.append(("Needs", f"OpenReliant {text(mod.needs)}"))
     facts.append(("Category", " / ".join(category_links(by_path[mod.category], by_path, base))))
