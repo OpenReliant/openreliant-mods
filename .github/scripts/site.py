@@ -1,6 +1,6 @@
 """Writes the mods' site into site/: the index page, which browses the mods by category, with each
 mod's thumbnail, name, version, author, what it needs, its description and the download of its
-latest release; a page for each mod, mods/<mod>/, with its pictures, what it is, who contributed it, its
+latest release; a page for each mod, mods/<mod>/, with its pictures, what it is, who made it, its
 download, its total downloads and its releases; updates/, every mod's releases, newest first; mods.json, the
 released mods as data, which OpenReliant's GET MODS screen reads to list and install them from the
 game; and sitemap.xml and robots.txt for search engines.
@@ -514,6 +514,17 @@ def waiting_of(mod, release: dict | None) -> str:
     return f'<div class="badges">{badge}</div>' if badge else ""
 
 
+def by_of(mod) -> str:
+    """Its author, as a link to the GitHub profile of the person who contributed it. Where several
+    people did, or its manifest names no author, their GitHub names follow as links instead."""
+    text = html.escape
+    profiles = [(name, f"https://github.com/{name}") for name in mod.contributors()]
+    if mod.author and len(profiles) == 1:
+        return f'<a href="{text(profiles[0][1])}">{text(mod.author)}</a>'
+    names = ", ".join(f'<a href="{text(address)}">{text(name)}</a>' for name, address in profiles)
+    return f"{text(mod.author)} ({names})" if mod.author and names else text(mod.author) or names
+
+
 def links_of(mod) -> str:
     """The links to its credits and licence, its source in an artist's repository, and its own
     website, where its manifest or its artist gives one other than this collection."""
@@ -571,7 +582,7 @@ def history(mod, releases: list[dict]) -> str:
 
 
 def mod_page(mod, by_path: dict[str, Category], release: dict | None, releases: list[dict], updated: str, built: str) -> str:
-    """A mod's own page: its pictures; what it is, who contributed it and what it needs; its download and its total
+    """A mod's own page: its pictures; what it is, who made it and what it needs; its download and its total
     downloads; its artist's notes; how to install it; and its releases."""
     text = html.escape
     base = "../../"
@@ -596,11 +607,8 @@ def mod_page(mod, by_path: dict[str, Category], release: dict | None, releases: 
     facts = []
     if mod.version:
         facts.append(("Version", text(mod.version)))
-    if mod.author:
-        facts.append(("By", text(mod.author)))
-    if contributors := mod.contributors():
-        facts.append(("Contributed by", ", ".join(
-            f'<a href="https://github.com/{text(name)}">{text(name)}</a>' for name in contributors)))
+    if by := by_of(mod):
+        facts.append(("By", by))
     if mod.needs:
         facts.append(("Needs", f"OpenReliant {text(mod.needs)}"))
     facts.append(("Category", " / ".join(category_links(by_path[mod.category], by_path, base))))

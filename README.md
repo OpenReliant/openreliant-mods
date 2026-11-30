@@ -63,8 +63,8 @@ them after the thumbnail, in the order of their names.
 
 Add the mod's folders to [`.github/CODEOWNERS`](.github/CODEOWNERS) under your GitHub name. GitHub
 then asks you for a review when a pull request changes your mod, and the mod's page on the site
-names you under "Contributed by", with a link to your GitHub profile. For an artist's repository,
-the owner of its `external/<artist>.ini` is the contributor of its mods.
+links its author's name to your GitHub profile. For an artist's repository, the owner of its
+`external/<artist>.ini` is the contributor of its mods.
 
 FLAC files go in Git LFS (`.gitattributes`), so that a clone doesn't have to fetch every recording:
 with Git LFS installed, `git add` stores them there. To clone without them, then fetch one mod's:
