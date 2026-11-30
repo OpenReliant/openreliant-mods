@@ -1,0 +1,23 @@
+# Who reviews what. GitHub asks the owners of a file for a review when a pull request changes it.
+#
+# The last matching line wins, so each mod's line names the maintainer as well as its author.
+# An owner needs write access to this repository: GitHub ignores a line whose owner lacks it.
+# When you add a mod of your own, add its folders here in the same pull request.
+
+* @vdmkenny
+
+# zabka14's mods.
+/mods/gameplay/alliance-blind-fire/ @zabka14 @vdmkenny
+/mods/gameplay/improved-landing-sequence/ @zabka14 @vdmkenny
+/mods/gameplay/skip-capital-ships/ @zabka14 @vdmkenny
+/mods/gameplay/unlimited-jack-hammers/ @zabka14 @vdmkenny
+/mods/sound/openreliant-theme/ @zabka14 @vdmkenny
+/sources/alliance-blind-fire/ @zabka14 @vdmkenny
+/sources/unlimited-jack-hammers/ @zabka14 @vdmkenny
+
+# LordBlacksun's mods.
+/mods/gameplay/homing-screamers/ @LordBlacksun @vdmkenny
+/sources/homing-screamers/ @LordBlacksun @vdmkenny
+
+# How the collection lists KonCyptFysh's art packs. The packs are in his own repository.
+/external/koncyptfysh.ini @KonCyptFysh @vdmkenny

@@ -61,6 +61,9 @@ thumbnail and a `license.txt` with its credits and licence, and open a pull requ
 its page on the site go in `sources/<mod>/screenshots`, as PNG, JPEG or WebP files. The page shows
 them after the thumbnail, in the order of their names.
 
+To be asked for a review when a pull request changes your mod, add its folders to
+[`.github/CODEOWNERS`](.github/CODEOWNERS) under your GitHub name.
+
 FLAC files go in Git LFS (`.gitattributes`), so that a clone doesn't have to fetch every recording:
 with Git LFS installed, `git add` stores them there. To clone without them, then fetch one mod's:
 
