@@ -5,6 +5,7 @@ The mods, in a folder for each category. A category's README says what goes in i
 - [Ships](ships)
 - [Environment and planets](environment)
 - [HUD and menus](interface)
+- [Translations and subtitles](translations)
 - [Weapons](weapons)
 - [Sound](sound)
 - [Missions](missions)
