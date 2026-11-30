@@ -1,3 +1,6 @@
 [submodule "external/koncyptfysh"]
 	path = external/koncyptfysh
 	url = https://github.com/KonCyptFysh/OpenReliant-Art-Packs.git
+[submodule "external/zabka14"]
+	path = external/zabka14
+	url = https://github.com/zabka14/openreliant-carrier-rooms-hd.git

@@ -37,3 +37,6 @@
 
 # How the collection lists KonCyptFysh's art packs. The packs are in his own repository.
 /external/koncyptfysh.ini @KonCyptFysh @vdmkenny
+
+# How the collection lists zabka14's HD carrier rooms. The mods are in his own repository.
+/external/zabka14.ini @zabka14 @vdmkenny
