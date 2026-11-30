@@ -40,5 +40,5 @@ change its line in `subtitles.txt`.
 `mod.png` is made from it:
 
 ```bash
-rsvg-convert -w 320 -h 240 mod.svg -o ../../mods/interface/subtitles-english/mod.png
+rsvg-convert -w 320 -h 240 mod.svg -o ../../mods/translations/subtitles-english/mod.png
 ```
