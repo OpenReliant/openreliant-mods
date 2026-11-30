@@ -1,7 +1,7 @@
 """Writes the mods' site into site/: the index page, which browses the mods by category, with each
 mod's thumbnail, name, version, author, what it needs, its description and the download of its
-latest release; a page for each mod, mods/<mod>/, with its pictures, what it is, its download, its
-total downloads and its releases; updates/, every mod's releases, newest first; mods.json, the
+latest release; a page for each mod, mods/<mod>/, with its pictures, what it is, who contributed it, its
+download, its total downloads and its releases; updates/, every mod's releases, newest first; mods.json, the
 released mods as data, which OpenReliant's GET MODS screen reads to list and install them from the
 game; and sitemap.xml and robots.txt for search engines.
 
@@ -571,7 +571,7 @@ def history(mod, releases: list[dict]) -> str:
 
 
 def mod_page(mod, by_path: dict[str, Category], release: dict | None, releases: list[dict], updated: str, built: str) -> str:
-    """A mod's own page: its pictures; what it is and what it needs; its download and its total
+    """A mod's own page: its pictures; what it is, who contributed it and what it needs; its download and its total
     downloads; its artist's notes; how to install it; and its releases."""
     text = html.escape
     base = "../../"
@@ -598,6 +598,9 @@ def mod_page(mod, by_path: dict[str, Category], release: dict | None, releases: 
         facts.append(("Version", text(mod.version)))
     if mod.author:
         facts.append(("By", text(mod.author)))
+    if contributors := mod.contributors():
+        facts.append(("Contributed by", ", ".join(
+            f'<a href="https://github.com/{text(name)}">{text(name)}</a>' for name in contributors)))
     if mod.needs:
         facts.append(("Needs", f"OpenReliant {text(mod.needs)}"))
     facts.append(("Category", " / ".join(category_links(by_path[mod.category], by_path, base))))
