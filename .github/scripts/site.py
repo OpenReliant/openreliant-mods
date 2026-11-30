@@ -97,6 +97,8 @@ a { color: var(--accent); text-underline-offset: 2px; }
 .where a:hover { color: var(--accent); }
 .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .badge { font-family: var(--display); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 10px; border: 1px solid var(--card-edge); color: var(--muted); background: #0b0e15; }
+.badge a { color: inherit; }
+.badge a:hover { color: var(--accent); }
 .badge.version { color: var(--accent); border-color: var(--accent-dim); }
 .description { margin: 0 0 18px; overflow-wrap: anywhere; color: #cfd3dd; }
 .download {
@@ -491,11 +493,11 @@ def card(mod, by_path: dict[str, Category], release: dict | None, updated: str, 
 
 
 def badges_of(mod, release: dict | None, updated: str) -> str:
-    """Its version, its author, the OpenReliant it needs and when it was last updated, as badges,
+    """Its version, its author (`by_of`), the OpenReliant it needs and when it was last updated, as badges,
     and a note where it needs an OpenReliant newer than the latest release."""
     text = html.escape
     badges = [f'<span class="badge version">Version {text(mod.version)}</span>' if mod.version else "",
-              f'<span class="badge">by {text(mod.author)}</span>' if mod.author else "",
+              f'<span class="badge">by {by}</span>' if (by := by_of(mod)) else "",
               f'<span class="badge">Needs OpenReliant {text(mod.needs)}</span>' if mod.needs else "",
               f'<span class="badge">Updated {text(updated[:10])}</span>' if updated else ""]
     return "".join(badges) + waiting_badge(mod, release)
