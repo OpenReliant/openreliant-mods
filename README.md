@@ -9,7 +9,8 @@ You need OpenReliant and your own copy of StarLancer. No mod here holds the PC g
 files as they ship. Some art packs rework the game's own models and textures, StarLancer Prequel
 Missions brings the free trial's two missions, with their lines and movies, and Cut Dreamcast
 Missions restores four missions cut from the campaign, from the Dreamcast version's disc, and
-Subtitles (English) holds the radio's dialogue as text. They all work over your copy of the game.
+Subtitles (English) holds the radio's dialogue as text, and
+Polski the game's text and that dialogue in Polish. They all work over your copy of the game.
 
 **[Browse and download the mods](https://mods.openreliant.space/)**, by category,
 each from its latest release, and see [the latest updates](https://mods.openreliant.space/updates/).
