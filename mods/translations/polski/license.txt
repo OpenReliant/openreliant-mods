@@ -8,6 +8,6 @@ the corrections the OpenReliant maintainers made in Subtitles (English).
 The game's text and dialogue are StarLancer's, and belong to their owners. The translation is
 offered here for people who own the game, and no licence of ours covers the original.
 
-The mod's manifest, its thumbnail, mod.png, and the script that draws it
-(sources/polski/thumbnail.py) are under the Mozilla Public License 2.0. The thumbnail is an
-original drawing made for this mod, not the game's art.
+The mod's manifest, its thumbnail, mod.png, and the drawing it is made from
+(sources/polski/mod.svg) are under the Mozilla Public License 2.0. The thumbnail is an original
+drawing, shared with Subtitles (English), not the game's art.

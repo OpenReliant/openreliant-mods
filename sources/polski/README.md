@@ -38,10 +38,11 @@ Aby poprawić tekst, zmień odpowiednią linię.
 
 ## Miniaturka
 
-`mod.png` rysuje skrypt [`thumbnail.py`](thumbnail.py) (wymaga biblioteki Pillow):
+`mod.png` powstaje z rysunku [`mod.svg`](mod.svg), takiego samego jak w modzie Subtitles (English),
+z nazwą języka:
 
 ```bash
-python3 thumbnail.py
+rsvg-convert -w 320 -h 240 mod.svg -o ../../mods/translations/polski/mod.png
 ```
 
 ## English
@@ -80,4 +81,9 @@ The mod is the three text files of its `[Text]` section, made from the export of
   other models to help), in the order of the Subtitles (English) mod and compared with its
   corrections. Nobody has checked all of it by ear.
 
-To correct a text, change its line. [`thumbnail.py`](thumbnail.py) draws `mod.png`.
+To correct a text, change its line. `mod.png` is made from [`mod.svg`](mod.svg), the drawing of
+Subtitles (English) with this language's name:
+
+```bash
+rsvg-convert -w 320 -h 240 mod.svg -o ../../mods/translations/polski/mod.png
+```
