@@ -36,7 +36,8 @@ change its line in `subtitles.txt`.
 
 ## The thumbnail
 
-`mod.svg` is an original drawing: a voice as a wave of bars, with a subtitle beneath it.
+`mod.svg` is an original drawing: the language's name, a voice as a wave of bars, and a subtitle
+beneath it. Polski's thumbnail is the same drawing with its own name.
 `mod.png` is made from it:
 
 ```bash

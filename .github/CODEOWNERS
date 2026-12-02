@@ -21,6 +21,10 @@
 /mods/translations/subtitles-english/ @vdmkenny
 /sources/subtitles-english/ @vdmkenny
 
+# Paxiu1984's Polish translation.
+/mods/translations/polski/ @Paxiu1984 @vdmkenny
+/sources/polski/ @Paxiu1984 @vdmkenny
+
 # LordBlacksun's mods.
 /mods/gameplay/homing-screamers/ @LordBlacksun @vdmkenny
 /sources/homing-screamers/ @LordBlacksun @vdmkenny
