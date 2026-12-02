@@ -122,6 +122,7 @@ Each change rests on the game's own text or on a twin line.
 | `ms28_int_001` | Copy that, Captain Mackay. | Copy that, Captain Mukai. |
 | `ms28_muk_007` | Excellent work, people. But I'm afraid it's not over yet. We're picking up a large group of coders and crud coming this way. Ring up a 91 for a rearm. | Excellent work, people. But I'm afraid it's not over yet. We're picking up a large group of Coalition craft coming this way. Link up with Nanny One for a rearm. |
 | `ms28_yam_001` | Tigers, we're picking up a large group of Coalition craft coming this way. Rink up with Nanny 1 for rearm. | Tigers, we're picking up a large group of Coalition craft coming this way. Link up with Nanny 1 for rearm. |
+| `ms2_prow_002` | Mayday! Mayday! This is Prowler Beta 6! We've been pushed! | Mayday! Mayday! This is Prowler Beta 6! We've been ambushed! |
 | `ms2_rel_001` | Forty-fifth, Baxter has dispatched a relief squadron. Return to the Reliant. | 45th, Baxter has dispatched a relief squadron. Return to the Reliant. |
 | `ms4_enq_002` | Forty-fifth, we're going to jump out before any Kamovs arrive. You take care of those fighters. | 45th, we're going to jump out before any Kamovs arrive. You take care of those fighters. |
 | `ms4_moo_004` | Petra's jumping out. | Petrov's jumping out. |
@@ -187,6 +188,7 @@ Each change rests on the game's own text or on a twin line.
 | `ner_status_001` | We're in a bad shape. It's not looking good. | We're in bad shape. It's not looking good. |
 | `ner_status_002` | We're shut up here! Help us out! | We're shot up here! Help us out! |
 | `ner_status_005` | I haven't been in better shape. | I've been in better shape. |
+| `plck_008` | They've got luck! | They've got lock! |
 | `rel_lnd_020` | Enrique's on the warpath, pilot. Get that ship down. Request granted. | Enriquez's on the warpath, pilot. Get that ship down. Request granted. |
 | `sil_bkoff_010` | We're talking to the wrong flyer, pilot. | You're talking to the wrong flyer, pilot. |
 | `tak_bkoff_008` | I like your style. I'm falling out. | I like your style. I'm pulling out. |
@@ -232,7 +234,6 @@ These read like mishearings, and nothing in the game's text settles them. Most a
 | `ms25_dice_2002` | Diceman | When we get in position, Hawkeye and myself will hit the bullet off. Your target is the Varyag. Remember, stay in formation. Once you're close enough, launch torpedoes. At that range, the Varyag won't have enough time to raise shields. Okay, good luck, people. |
 | `ms25_muk_001` | Captain Mukai | I copy, Alpha Vita. We're moving in. |
 | `ms26_muk_008` | Captain Mukai | RUN STUPIDOS! |
-| `ms2_prow_002` | Prowler | Mayday! Mayday! This is Prowler Beta 6! We've been pushed! |
 | `ms4_con1_002` | Condor | It's right at 45th, huh? You jokers are earning a bit of a reputation. Well, the jury's still out as far as we're concerned. |
 | `ms4_con3_002` | Condor | This is Condor 3, I'm going up! AHHHHH! |
 | `ms4_nic_002` |  | The 45th, I go hunting for eagles but find ducks. I was hoping for some worthy opponents. Kamov One, move in and finish the freighter. Wolf Wing, finish these amateurs. I have more important matters to attend to. |
