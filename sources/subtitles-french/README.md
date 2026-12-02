@@ -6,23 +6,28 @@ pieces that show one after the other. It needs an OpenReliant that shows radio s
 
 ## Where the text comes from
 
-The French is translated, with AI help, from
-[Subtitles (English)](../subtitles-english/README.md) as of its version 1.0.2: the same line
-names, in the same order, with the same `|` splits. The English is a machine transcription that
-nobody has checked by ear, so where it was plainly misheard the translation follows the sense of
-the line, and where it was nonsense the translation is a guess that fits the scene.
+StarLancer came out in French with a full French dub. The subtitles are that dub's words, so a
+player with the French release reads what they hear, and a player with the English release reads
+the official French version of each line.
 
-The translation keeps:
+1. **The recordings.** `sltool speech extract` takes the 4278 lines out of the French release's
+   `MS_SPEECH\MSSPEECH.HOG`. Their names are the English release's, so each one goes with the line
+   of the same name in [Subtitles (English)](../subtitles-english/README.md).
+2. **The transcript.** Whisper (large-v3-turbo) transcribed every line in French
+   ([`tools/transcribe.py`](tools/transcribe.py)).
+3. **Corrections.** Each line was corrected, with AI help, against its English subtitle and the
+   French release's own text: spelling, punctuation and French spacing, the game's names as the
+   French release writes them (Vipère, Dragon Rouge, la Garde Noire, Boridin, Morzov...), and words
+   Whisper misheard where the sense and the sound settle them. The wording stays the dub's, even
+   where it differs from the English.
+4. **The gaps.** The French release has no recording of 75 lines, and has 80 others as empty
+   recordings (all of Claymore's, among them). Their text is translated from the English subtitle.
+5. **The file.** [`tools/build.py`](tools/build.py) puts the lines in the English mod's order and
+   splits a line longer than 110 characters, as the English mod does.
 
-- the call signs, people, ships, fighters, squadrons and places as the game names them (Viper,
-  Reliant, Kurgen, Ronin...), with "le 45e" for the 45th and "escadrille" for a wing;
-- the radio's words in French: reçu, affirmatif, négatif, Éjection !;
-- "tu" between pilots, and "vous" to a whole squadron and to a superior;
-- French spacing before `!`, `?`, `:` and `;`, and only letters of the Western European alphabet,
-  which is what the game can show.
-
-When Subtitles (English) corrects a line, the French line with the same name may need the same
-correction. To correct a subtitle, change its line in `subtitles.txt`.
+[`REVIEW.md`](REVIEW.md) lists the lines to check by ear: the gaps, and the 255 lines that the
+correction changed most from what Whisper heard. To correct a subtitle, change its line in
+`subtitles.txt`.
 
 ## The thumbnail
 

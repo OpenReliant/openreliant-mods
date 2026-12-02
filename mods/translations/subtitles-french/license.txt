@@ -1,13 +1,13 @@
 Sous-titres (français), a mod for OpenReliant
 =============================================
 
-French translation: Zabk (zabka14), AI-assisted.
-The subtitles are translated from Subtitles (English): Paweł (Paxiu1984)'s machine transcription
-of the game's speech, with the corrections the OpenReliant maintainers made to it.
+Transcription: Zabk (zabka14), from the French release's own recordings, by machine, then
+corrected with AI help. The lines the French release lacks are translated from Subtitles
+(English), Paweł (Paxiu1984)'s transcription with the OpenReliant maintainers' corrections.
 
-The dialogue is StarLancer's, and belongs to its owners. The translation is offered here as
-subtitles for people who own the game, and no licence of ours covers the original.
+The dialogue is StarLancer's, and belongs to its owners. It is offered here as subtitles for
+people who own the game, and no licence of ours covers it.
 
-The mod's manifest, its thumbnail, mod.png, and the drawing it is made from
-(sources/subtitles-french/mod.svg) are under the Mozilla Public License 2.0. The thumbnail is an
-original drawing, shared with Subtitles (English) and Polski, not the game's art.
+The mod's other files, its manifest and the tools in sources/subtitles-french, are under the
+Mozilla Public License 2.0. Its thumbnail, mod.png, is an original drawing
+(sources/subtitles-french/mod.svg), shared with Subtitles (English) and Polski, not the game's art.

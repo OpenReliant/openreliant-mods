@@ -10,7 +10,7 @@ files as they ship. Some art packs rework the game's own models and textures. St
 Missions brings the free trial's two missions, with their lines and movies. Cut Dreamcast Missions
 restores four missions cut from the campaign, from the Dreamcast version's disc. Subtitles (English)
 adds the radio's dialogue as text, Polski translates the game's text and that dialogue into Polish,
-and Sous-titres (français) translates the dialogue into French. They all work over your copy of the
+and Sous-titres (français) adds the French dub's dialogue as text. They all work over your copy of the
 game.
 
 **[Browse and download the mods](https://mods.openreliant.space/)**, by category,
