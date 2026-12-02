@@ -136,6 +136,27 @@ def announce(mod: Mod, webhook: str) -> None:
 # show it, and the site reads only the notes' list of changes.
 THREAD = re.compile(r"<!-- discord-thread: (\d+) -->")
 UNKNOWN_CHANNEL = 10003
+# The forum's tag for each folder of mods/, by its ID. A mod in a folder that has none is tagged
+# Other.
+TAGS = {
+    "environment": "1577810262839398420",
+    "gameplay": "1577810300550512700",
+    "interface": "1577810441294323772",
+    "missions": "1577810463155032095",
+    "ships": "1577810482046181457",
+    "sound": "1577810500014710967",
+    "translations": "1577810526132641962",
+    "weapons": "1577810546764546048",
+}
+OTHER_TAG = "1577810561905725610"
+
+
+def tag_of(mod: Mod) -> str:
+    """The forum's tag for the mod's folder of mods/."""
+    folder = mod.category.split("/")[0]
+    if folder not in TAGS:
+        print(f"::warning::{mod.id} is in mods/{folder}, which has no forum tag, so it's tagged Other.", file=sys.stderr)
+    return TAGS.get(folder, OTHER_TAG)
 
 
 def published() -> list[dict]:
@@ -162,7 +183,8 @@ def listed_changes(notes: str) -> list[str]:
 
 def to_forum(mod: Mod, releases: list[dict], webhook: str) -> None:
     """Make sure the mod's newest published release is in its forum post: the post a release of the
-    mod recorded, or a new one named after the mod when none did or it's gone. So a mod's first
+    mod recorded, or a new one named after the mod and tagged with its folder of mods/ when none
+    did or it's gone. So a mod's first
     release opens its post, its later ones go in it, and a release that couldn't be posted is
     posted on the next run."""
     prefix = f"{mod.id}-v"
@@ -180,7 +202,7 @@ def to_forum(mod: Mod, releases: list[dict], webhook: str) -> None:
             return
     if not thread or status != 200:
         content = f"**{newest['title']}**\n{mod.description}"[:1900] + f"\n{links(mod, newest['tag'])}"
-        status, answer = send(webhook, {"thread_name": mod.name[:100], "content": content})
+        status, answer = send(webhook, {"thread_name": mod.name[:100], "applied_tags": [tag_of(mod)], "content": content})
         if status != 200:
             print(f"::warning::Could not open a forum post for {newest['tag']} (HTTP {status}).", file=sys.stderr)
             return
