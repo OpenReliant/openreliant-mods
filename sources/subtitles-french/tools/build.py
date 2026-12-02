@@ -32,6 +32,10 @@ for i in range(CHUNKS):
 # Lines the French release doesn't have: the earlier translation of the English.
 translated = {l.split(' = ', 1)[0]: l.split(' = ', 1)[1].replace(' | ', ' ')
               for l in open(f'{S}/subtitles_translated.txt', encoding='utf-8').read().split('\n') if ' = ' in l}
+# Lines the French release has as empty recordings: written from the English, not heard.
+silent = set(open(f'{S}/fr2/empty.txt', encoding='utf-8').read().split())
+ABSENT = "# Traduit de l'anglais : la VF n'a pas cette réplique."
+SILENT = "# Traduit de l'anglais : la VF a cette réplique sans voix."
 
 WIDTH = 110  # about two lines of the display, as Subtitles (English) splits them
 def pieces(text):
@@ -57,6 +61,7 @@ head = [
     "# Le texte est celui du doublage français de StarLancer, transcrit par machine puis corrigé, pas encore vérifié à l'oreille.",
     "# | découpe une longue réplique en morceaux qui s'affichent l'un après l'autre.",
     "# Une réplique sans texte n'a pas encore de sous-titre.",
+    "# Une réplique dont le texte est traduit de l'anglais, faute de voix en VF, a un commentaire \"Traduit de l'anglais\" juste au-dessus.",
 ]
 out, missing, from_en = [], [], []
 for l in en_lines[4:]:
@@ -75,6 +80,8 @@ for l in en_lines[4:]:
     t = re.sub(r' +([!?:;])', r' \1', re.sub(r'(?<=[^\s!?:;])([!?:;])(?=\s|$)', r' \1', t))
     text = ' | '.join(pieces(t))
     if text[0] in ' "' or text[-1] in ' "': text = '"' + text + '"'
+    if n in from_en: out.append(ABSENT)
+    elif n in silent: out.append(SILENT)
     out.append(f'{n} = {text}')
 text = '\n'.join(head + out)
 text.encode('cp1252')

@@ -2,6 +2,7 @@
 # Le texte est celui du doublage français de StarLancer, transcrit par machine puis corrigé, pas encore vérifié à l'oreille.
 # | découpe une longue réplique en morceaux qui s'affichent l'un après l'autre.
 # Une réplique sans texte n'a pas encore de sous-titre.
+# Une réplique dont le texte est traduit de l'anglais, faute de voix en VF, a un commentaire "Traduit de l'anglais" juste au-dessus.
 
 # Mission 1
 MS1_MOO_001 = Je m'appelle Mike Horrigan, nom de code Moose. J'ai été affecté comme ton copilote. | Je suis assis juste derrière toi. Prends bien soin de cette caisse et on s'entendra bien.
@@ -339,10 +340,13 @@ MS5_MAM_001 = Ici Mammouth 009 en approche.
 MS5_ENQ_004 = 45e ! Mettez immédiatement le cap sur Nav 3 ! Le convoi est attaqué !
 MS5_MAG_011 = Allez-y, 45e. On vous rejoint dès qu'on a fini ici.
 MS5_VIP_010 = 45e, on y va !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS5_MAG_001 = Toutes les tourelles sont neutralisées. Gamma, il est à vous.
 MS5_GAM1_001 = Ici Gamma, procédons au lancement !
 MS5_GAM1_002 = Marquez un croiseur au tableau de chasse de Gamma.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS5_MAG_002 = Beau travail, Gamma.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS5_MAG_003 = Cobras, éliminez ces chasseurs.
 MS5_VIP_009 = Attention, les modules du cargo doivent demeurer intacts.
 MS5_MOO_001 = Hé, tu as entendu ? Les modules doivent rester intacts !
@@ -509,8 +513,10 @@ MS9_BAN_014 = Vous parlez d'une mission, 45e ! Commencez la procédure d'atterri
 MS9_PROW_001 = Nous sommes en difficulté, 45e. Ils sont arrivés comme l'éclair. | Nous avons perdu 80 % des systèmes du vaisseau. Ils cherchent à se procurer les codes.
 MS28_MOO_004 = Oh bon sang, on n'avait pas besoin de ça !
 MS9_ENQ_017 = McGann, tu nous paieras ça !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS9_MAG_001 = Vous n'êtes pas de taille, Enriquez. Dites à Stahl de nous remettre ces codes. Ma patience a des limites.
 MS9_STAL_007 = Ha ! McGann ! Sale traître ! Je préfère mourir que te donner ces codes !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS9_MAG_002 = Soit. Cobras, éliminez-les.
 MS9_ENQ_018 = Endeavor, on a besoin de renforts !
 MS9_END_001 = Négatif, 45e, nous arrivons à peine à faire fonctionner le système de survie. | Il va falloir vous débrouiller seuls maintenant.
@@ -652,14 +658,23 @@ MS11_ENQ_001 = Nous venons d'apprendre qu'ils sont retenus. Nous ne pouvons pas 
 MS11_BAN_002 = Bien reçu, commandant.
 MS11_GAM1_001 = Ici Gamma 1, nous maintenons notre position jusqu'à ce que vous ayez les coordonnées des boucliers principaux.
 MS11_BAN_003 = Reçu, chef d'escadron Gamma. 45e, préparez-vous à passer en propulsion spatio-temporelle.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_DICE11_002 = Voilà le Bremen, les gars. Les Vampires doivent nous attendre.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_KLA11_200 = 45e, ici le Commandant Steiner. J'espère que vous êtes prêts pour un peu d'action. | Je peux maintenant vous informer que, pour des raisons de sécurité, votre briefing de mission était incomplet.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_MOO11_001 = Comment ça, incomplet ?
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_KLA11_001 = Alpha Leader, si vous voulez bien briefer vos hommes.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_BAN11_004 = Bien, écoutez-moi, pilotes. | En arrivant dans la zone cible, nous ouvrirons une brèche dans les défenses satellites du Czar, comme prévu. | Ensuite, notre nouvel objectif est d'escorter un navire d'abordage jusqu'au centre de contrôle du dock. | Un groupe de marines tentera alors d'y entrer et de pirater l'ordinateur central, | pour donner à Gamma les coordonnées précises de ses boucliers principaux. | Cela nous donnera une fenêtre pour détruire son noyau et le mettre hors de combat pour de bon. | Bien, au travail !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_GAM11_001 = Ici Gamma 1, 45e. Nous restons ici jusqu'à l'attribution de nos cibles.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_KLA11_002 = Bien, 45e, nous ferons venir le navire d'abordage quand vous aurez dégagé la voie. Tous en position. | Attachez-vous bien, les gars, on a déjà testé ces engins et ils ont un sacré coup de pied.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_BAN11_005 = Reçu, Commandant. J'ai hâte de faire le voyage.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_MOO11_002 = Mise sous tension.
 MS11_MOO_002 = Waouh ! Saturne en un seul bond !
 MS11_BAN_004 = J'ai un signalement du Czar. Approchez et occupez-vous de ces satellites. | Alpha 5, prends les coordonnées des boucliers principaux du Czar.
@@ -699,7 +714,9 @@ MS11_MOO_008 = Coup au but ! Ça va exploser ! Fichons le camp !
 MS11_MOO_009 = Ouais ! On l'a eu, 45e ! On l'a eu !
 MS11_DICE_008 = Ouais ! La Coalition va avoir besoin d'un nouveau vaisseau amiral !
 MS11_KLA_012 = Beau travail, pilotes. Maintenant, quittons les lieux. Préparez-vous à passer en propulsion spatio-temporelle.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_REL11_002 = Content de vous revoir, pilotes. | Vous pouvez raccompagner ces types à la porte avant qu'ils appellent des renforts ?
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_BAN11_017 = Reçu, Contrôle Reliant. 45e, Vampires, engagez.
 MS11_ENQ_003 = Attendez, 45e ! On détecte un puits gravitationnel par tribord avant !
 MS11_KLA_015 = Une attaque par une porte spatio-temporelle !
@@ -868,6 +885,7 @@ MS15_MOO_2002 = Hé, ça serait pas des Loki à côté du fort ?
 MS15_BAN_2004 = Mais d'où est-ce qu'ils sortent ?
 MS15_DICE_2005 = Ce sont des chasseurs Loki. On peut être sûr que d'autres attendent pas loin.
 MS15_BAN_032 = On a de la visite !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS15_MAG_001 = Vous ne savez pas lire, bande d'idiots ? Cobras, éliminez-les.
 MS15_VIP_001 = Salut, les Tigres, ça faisait longtemps.
 MS15_MOO_004 = Hé, on aurait dit Vipère.
@@ -882,6 +900,7 @@ MS15_GAM2_005 = Reçu, Alpha Leader, je suis en route.
 MS15_GAM1_007 = Boucliers baissés ! Je lance les torpilles ! Dégagez la zone !
 MS15_GAM2_006 = Torpilles lancées ! Dégagez la zone !
 MS15_DICE_2001 = D'autres chasseurs en vue !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS14_BAN_26 = Allez ! Abattez ces chasseurs !
 
 # Mission 16
@@ -1862,70 +1881,134 @@ CHNTNT_012 = Ta perte sera ma récompense, pilote.
 CHNTNT_013 = Oh, tu vas mourir aujourd'hui, pilote.
 CHN_RES_001 = Je vais te faire payer ton insulte, pourriture.
 CLADTH_001 = Je suis en difficulté !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLAEJT_001 = Éjection ! Éjection !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_001 = Négatif, je suis submergé.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_002 = Je suis occupé, mon pote. Négatif.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_003 = J'ai du pain sur la planche, je peux rien faire.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_004 = Allez, tu peux y arriver ! Détruis-le, pilote !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_005 = Affirmatif.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_006 = Pas de problème.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_007 = Je m'en occupe, tiens bon !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_008 = J'arrive !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_009 = Je suis trop endommagé, désolé, je peux rien faire.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_010 = Je suis en mauvaise posture. Négatif.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_AMT_011 = J'ai essuyé des dégâts !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_001 = Négatif.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_002 = Désolé, je peux rien faire.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_003 = Impossible de faire ça.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_004 = J'ai reçu des ordres. Négatif.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_005 = Il est à toi.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_006 = Je te le cède volontiers.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_007 = OK, tire !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_008 = J'aime ton style. Je te laisse.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_009 = Compris. Détruis-le !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_010 = Tu t'adresses pas au bon pilote.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_011 = Vérifie les informations sur ta cible, crâneur.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Bkoff_012 = Tu t'embrouilles, frimeur.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_IOU_001 = Pas de problème.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_IOU_002 = Quand tu veux.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_IOU_003 = C'est ta tournée, fiston.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_IOU_004 = Hé, quand tu veux. Filons !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_001 = On est en mauvais état, ça a l'air sérieux.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_002 = On a été sévèrement touchés. Besoin d'assistance.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_003 = Les systèmes sont en panne ! On ne peut pas encaisser beaucoup plus !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_004 = Nous avons de sérieux problèmes. Les systèmes tombent en panne les uns après les autres.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_005 = J'ai été en meilleure forme.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_006 = Ça va, j'assure.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_007 = Dégâts modérés, ça va.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_008 = Des dégâts, mais on s'en sortira.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_009 = Tout va bien. Une vraie promenade du dimanche.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_010 = Frais et dispo.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_Status_011 = Les systèmes sont en parfaite condition. À vous.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_cmon_001 = Tu veux jouer au dur ?
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_cmon_002 = Tu me cherches ?
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_cmon_003 = Content que t'aies le sens de l'humour.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_cmon_004 = Range tes vannes, as de l'espace.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_001 = Négatif.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_002 = Désolé, je peux rien faire.
 CLA_hlpme_003 = Impossible de faire ça !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_004 = J'ai reçu des ordres. Négatif.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_005 = Accroche-toi, j'arrive.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_006 = Attention à 6 heures, j'arrive.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_007 = Je me ferai un plaisir.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_008 = Compris, je m'en occupe.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_009 = J'ai mieux à faire, pilote.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_010 = Ne me fais pas perdre mon temps.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_011 = Je ne suis pas ta baby-sitter.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CLA_hlpme_012 = Suis le programme, pilote !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CM_RES_001 = Tu n'es pas de taille face à moi, pilote.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CM_RES_002 = C'était stupide. Très stupide. Prépare-toi à mourir, pilote.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CM_RES_003 = Tu aurais dû rester chez toi aujourd'hui. Tu serais encore en vie.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CM_RES_004 = C'est tout ce que l'Alliance a de mieux à offrir ?
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CM_RES_005 = Tu veux m'affronter ? Allez, voyons ce que tu vaux.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CM_RES_006 = L'Alliance doit être à bout pour envoyer des imbéciles comme vous contre moi.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CM_RES_007 = De bien grands mots pour un homme mort.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CM_RES_008 = Tiens, les volontaires du 45e. On va s'amuser.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CM_RES_009 = Tu vas mourir vite, pilote.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 CM_RES_010 = Tiens, le 45e. Ravi de vous revoir.
 CUTDTH_001 = Je suis touché ! Je suis touché !
 CUTEJT_001 = J'ai encaissé trop de dégâts ! Éjection !
@@ -2755,6 +2838,7 @@ JUI_hlpme_009 = Hé, j'ai mieux à faire, pilote !
 JUI_hlpme_010 = Ne me fais pas perdre mon temps !
 JUI_hlpme_011 = Je suis pas ta baby-sitter !
 JUI_hlpme_012 = Suis le programme, pilote !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 LIN_Status_013 = Je prends quelques coups, mais ça va.
 Loadout =
 MOOLND_001 = Allez, on n'est pas en promenade ! Atterris !
@@ -2810,17 +2894,29 @@ MS10_GAM2_003 = Nous approchons ! Nous devons baisser nos boucliers avant le lan
 MS10_GAM2_004 = Hé, 45e ! Nous sommes sous le feu ennemi !
 MS10_GAM2_005 = Ici Gamma 2 ! Nous baissons nos boucliers ! Couvrez-nous !
 MS10_GAM2_006 = Nous avons perdu Gamma 1 ! Je vais devoir terminer seul !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_001 = Quelqu'un, dites quelque chose.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_002 = Bravo, 45e. Rappelez-moi de rater votre prochain numéro.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_003 = Faites venir cette Nanny tout de suite. On ne peut plus perdre de temps.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_004 = Ici Gamma 1. On se fait tailler en pièces. Vite !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_005 = Bon sang, 45e. On a perdu Gamma 2. Faites venir cette Nanny tout de suite. On ne peut plus perdre de temps.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_006 = Je suis impressionné, 45e.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_007 = Approche en cours ! N'oubliez pas qu'on doit baisser nos boucliers avant le tir, restez vigilants !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_008 = 45e, on encaisse des dégâts ici.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_009 = Ici Gamma. On baisse les boucliers. Surveillez vos arrières.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_010 = Escadrille Alpha, ici le chef Gamma. On a perdu Gamma 2, je reprends sa cible.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_011 = Torpilles lancées. Je répète, torpilles lancées.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS10_GAMM1_012 = Encore un point pour les G-men. On décroche.
 MS10_MOO_001 = L'autre Sabre tente de fuir !
 MS10_MOO_006 = La tour de transmission a été détruite.
@@ -2896,8 +2992,11 @@ MS15_GAM1_003 = Je n'arrive pas à le semer ! Aaaah !
 MS15_GAM1_2001 = J'attaque !
 MS15_GAM2_001 = Il me tire dessus !
 MS15_GAM2_002 = Je suis touché, je suis...
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS15_MAG_002 = C'est trop facile. J'en aurais presque honte.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS15_MAG_003 = Tu as appris quelques trucs depuis la dernière fois, hein ?
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS15_MAG_004 = Vipère, viens ici, tout de suite ! On a besoin de renforts !
 MS15_MAG_005 = Vipère, où es-tu, espèce de... ?
 MS15_MOO_002 = Non ! Gamma 2 a été descendu !
@@ -2996,6 +3095,7 @@ MS19_NPET_005 = Débarrassez-moi de cette ordure !
 MS19_NPET_006 = Niet ! Niet ! Niet !
 MS1_BAN_005 = Beau travail, pilote. Tu viens de descendre un chasseur de la Garde Noire.
 MS1_GULL_005 = Touché en plein ! Abandonnons !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS1_GULL_009 = Allez, 45e, on se fait toucher !
 MS1_LUN_002 = Nous sommes touchés, éjection, éjection !
 MS1_LUNtwo_002 = Mon Dieu, non ! Noooon !
@@ -3127,6 +3227,7 @@ MS24_KUL_002 = Pas de votre vivant. Escadron Krestov, exterminez-les.
 MS24_MAR_002 = On ne parle pas comme ça des morts, voyons.
 MS24_MGAM1_003 = Nous sommes touchés ! Nous sommes touchés !
 MS24_MGAM1_004 = Dans le mille !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS24_MGAM1_005 = Et on décroche.
 MS24_MGAM2_001 = Non ! Non !
 MS24_MOO_004 = Ouais, joli boulot, Gamma !
@@ -3277,6 +3378,7 @@ MS28_STL_003 = Allez, plus que quelques secondes et on...
 MS28_STL_004 = Charge en place ! Je m'en vais !
 MS28_STL_005 = Bon travail, les Rippers ! Retournez maintenant au Yamato !
 MS28_YAM_001 = Les Tigres, nous détectons un groupe important d'appareils de la Coalition se dirigeant par ici. | Rejoignez Nanny 1 pour faire le plein de munitions.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS2_COUGWL_002 = Qu'est-ce qu'on attend ? Allons-y !
 MS2_KES_007 = Un des Mammouths a été touché ! Éliminez ces maudites torpilles !
 MS2_KES_008 = Nous avons perdu le Santa Maria ! Qu'est-ce que vous faites, 45e ?
@@ -3289,6 +3391,7 @@ MS2_MOO_009 = C'est pas vrai, on a perdu les deux Mammouths !
 MS2_NAN_003 = J'ai récupéré le module du général. Je file.
 MS2_TAN_015 = 45e, prenez vos positions d'escorte.
 MS2_TAN_2008 = L'Antonov a été détruit. Beau travail !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS2_TAN__002 = Contrôle Washington, il nous faut un scan longue portée de notre position. Je veux savoir ce qu'il y a dehors.
 MS3_CAR_001 = Patrouille de l'Alliance, ici cargo Charlie 19. Nous sommes attaqués. Requérons assistance immédiate, bitte.
 MS3_CAR_002 = Nous sommes endommagés ! Dépêchez-vous !
@@ -3341,6 +3444,7 @@ MS6_BAN_008 = Ne relâchez pas votre attention ! On va y arriver !
 MS6_BAN_009 = Allez, remuez-vous, on perd trop de monde !
 MS6_BAN_018 = Bon travail, 45e. Protégez maintenant le vaisseau de ramassage.
 MS6_BAN_023 = Vous noierez vos sentiments de culpabilité plus tard, 45e. Continuez !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_BAN_028 = Plus aucune capsule, 45e. On se tire d'ici.
 MS6_BAN_2001 = 45e, en route !
 MS6_BAN_2003 = Nous avons perdu un Ripper !
@@ -3353,22 +3457,38 @@ MS6_MAM1_001 = Éliminez-le !
 MS6_MAM2_001 = Mère de Dieu !
 MS6_MAM3_001 = Non ! Non ! Aaah !
 MS6_MAM4_001 = Nous sommes touchés ! Nous sommes touchés !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS6_MOO1_001 = Ce n'est pas normal.
 MS6_NAN1_010 = Joli travail, 45e ! Toutes les torpilles ont été éliminées !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD10_001 = Non, on ne veut pas mourir.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD11_001 = Faites ce que vous devez, 45e !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD12_001 = Non ! Pitié !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD13_001 = Ne nous tuez pas !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD14_001 = Ma famille !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD15_001 = Oh mon Dieu !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD1_001 = Ne faites pas ça !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD2_001 = Pitié, non !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD3_001 = Non ! Non ! Pitié !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD4_001 = Non !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD5_001 = Ah !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD6_001 = Non ! Non !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD7_001 = Aaaaaaah !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD8_001 = Non !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS6_POD9_001 = Vous ne pouvez pas faire ça !
 MS6_RIP1_2002 = Je suis touché ! Je suis touché !
 MS6_RIP2_2001 = Il m'a verrouillé !
@@ -3411,10 +3531,15 @@ MS7_GAM1_003 = Ça fait partie de la mission !
 MS7_GAM2_001 = Couvrez-moi !
 MS7_GAM2_002 = Je suis touché ! Je suis touché !
 MS7_GAM2_003 = Ça, c'était pour Hawkins !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS7_GAMM1_002 = Merde ! Tourelles antiaériennes en vue !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS7_GAMM1_003 = Ça fait partie du service !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS7_GAMM2_001 = Allez ! Couvrez-moi !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS7_GAMM2_002 = Je suis touché !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS7_GAMM2_003 = Ça, c'était pour Hawkins !
 MS7_MAK_003 = À l'aide, sortez-moi de là !
 MS7_MAK_004 = Non ! Non ! Non !
@@ -3433,6 +3558,7 @@ MS7_NAN2_003 = Je suis dans la ligne de mire !
 MS7_RAH_003 = Tu as quelque chose à ajouter avant que j'en termine avec toi ?
 MS7_RAH_004 = Enfin, un adversaire digne de ce nom.
 MS7_RAH_006 = Non ! Non ! Aaah !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS7_SHAR_001 = Une manœuvre audacieuse, 45e, mais hélas, futile. Escadrille Général, détruisez ce vaisseau d'abordage.
 MS8_BAN_006 = Ils ont détruit le Reliant, c'est pas possible ! | Ils n'ont même pas eu le temps de lancer des modules de sauvetage.
 MS8_BAN_008 = 45e, commencez la procédure d'atterrissage.
@@ -3485,7 +3611,9 @@ MS9_BSHP_010 = J'ai réengagé le Berijev.
 MS9_BSHP_011 = L'unité d'abordage est de retour à bord. Nous nous retirons. Couvrez-nous !
 MS9_BSHP_012 = Nous allons rejoindre le convoi d'approvisionnement.
 MS9_BSHP_013 = 45e ! Nous sommes sous le feu ennemi !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS9_BSHP__001 = Reçu, Commandant. On s'approche.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS9_BSHP__002 = J'ai un point de contact. On est arrimés.
 MS9_DICE_006 = Et un vaisseau de la Coalition !
 MS9_ENQ_003 = Beau travail, 45e !
@@ -3500,9 +3628,13 @@ MS9_FOS_009 = Hellcats, restez ici et couvrez le vaisseau !
 MS9_FOS_012 = Hellcats, on a besoin d'un coup de main avec le Kozah.
 MS9_FOS_015 = Disons que la flotte de la Coalition est amputée d'un vaisseau. | J'ai cru comprendre que notre vieil ami McGann nous a rendu visite.
 MS9_FOS_016 = Beau travail, 45e.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS9_MAG_003 = Allez, le bleu. Tu me facilites la tâche.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS9_MAG_004 = Tu t'es entraîné, le bleu. Je suis impressionné.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS9_MAG_005 = Cobras, débarrassez-moi de ce clown !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 MS9_MAG_006 = Cobras, on se retire.
 MS9_MOO_003 = Tu as entendu ça ? Descends-le !
 MS9_MOO_004 = Ouais, on l'a eu !
@@ -3517,8 +3649,11 @@ MS9_STAL_008 = Nom d'un chien, on n'en menait pas large, 45e.
 MSIA_INS_002 = Temps supplémentaire accordé.
 MSIA_INS_008 = Vague ennemie vaincue.
 MSIA_INS_009 = Niveau réussi. Confrontation test.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_BAN15_070 = Merci, Pumice. Bon voyage.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_CON4_007 = Merci, 45e. Vous pouvez être fiers.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_ENQ4_004 = Escadrille Alpha, nouveaux ordres. | Nous venons de recevoir un signal de détresse d'un ravitailleur de l'Alliance dans votre secteur. | Il est attaqué et a besoin d'aide. Nous téléchargeons sa position. | Groupe Condor, dirigez-vous vers Fort Baxter. 45e, en route, tout de suite.
 MS_FLTR_000 = Cible.
 MS_FLTR_000A = Positif.
@@ -3533,20 +3668,35 @@ MS_FLTR_008 = Huit.
 MS_HUDTR_014 = Bien joué, pilote. Le vaisseau ennemi a été éliminé.
 MS_HUDTR_044 = Vous avez maintenant terminé la phase 2 de l'entraînement de base.
 MS_HUDTR_1001 = Vous pouvez ouvrir le feu lorsque vous êtes prêt.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_KLA8_010 = Reçu, Alpha Leader, je les appelle. Bon, tout le monde s'écarte, ce porte-vaisseaux va exploser.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_KLA8_011 = Reçu, Alpha Leader, je les appelle. Bon, tout le monde, tenez ces chasseurs à distance. | Puis écartez-vous, ce porte-vaisseaux va exploser.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_MOO16_007 = Chasseurs en approche.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_MOO21_001 = Mère de Dieu, regardez la taille de ce truc.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_MOO21_002 = Quoi ? Contrôle Yamato, je détecte une signature de charge. Attendez. Le canon ionique. Il est en ligne.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_MOO3_200 = Content d'être rentré, vieux.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_NAN6_003 = Voilà. Plus de capsules à ramasser. On se tire d'ici.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_PROW_001 = On est dans le pétrin, 45e. Ils sont sortis de nulle part. On a perdu 80 % des boucliers. | Ils en veulent à la cargaison. Vite !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_PUMA15_070 = C'était génial, les gars. À plus. Je saute.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_VIC21_001 = Il est quoi ?
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_VIP4_004 = Cessez le feu, pilotes. Content de vous voir. On n'était pas sûrs que vous pourriez vous joindre à la fête.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_VIP4_011 = Le groupe Condor est mort. Vous m'avez vraiment déçu, pilotes. On rentre. Préparez-vous à sauter.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_VIP4_014 = Bien joué, les gars. On rentre. Préparez-vous à sauter.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_VIP6_027 = Bon, les gars, vous l'avez entendu. On y va !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 MS_VIP6_028 = Plus aucune capsule, 45e. On se tire d'ici.
 NANPKUP_001 = Ici Nanny Leader, c'est votre jour de chance, les filles, on arrive.
 NANPKUP_002 = Voilà la cavalerie ! Ici Nanny Leader à votre rescousse !
@@ -3757,6 +3907,7 @@ RUSDTH_007 = Il m'a accroché ! Il m'a accroché !
 RUSDTH_008 = J'peux pas le larguer ! J'peux pas le larguer !
 RUSDTH_009 = Je suis touché ! Je suis touché !
 RUSDTH_010 = Système en panne ! Perdu le contrôle !
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 RUSDTH_011 = Alliance, tu vas payer !
 RUSDTH_012 = Adieu !
 RUSTNT_001 = Prépare-toi à mourir, crétin de l'Alliance !
@@ -4260,6 +4411,7 @@ WRP_002 = Coordonnées de saut spatio-temporel définies, prêt au saut !
 WRP_003 = Système de propulsion spatio-temporelle activé, c'est parti !
 WRP_004 = Propulsion spatio-temporelle activée.
 WS_RMO4n = Tu perds les pédales, mon pote.
+# Traduit de l'anglais : la VF a cette réplique sans voix.
 WS_RMO5g = Hé, as de l'espace, comment ça va ?
 YAMBDG_001 = Vous avez l'autorisation de lancement.
 YAMBDG_002 = Préparez-vous au lancement.
@@ -4413,7 +4565,11 @@ jor_hlpme_009 = J'ai mieux à faire, pilote.
 jor_hlpme_010 = Ne me fais pas perdre mon temps, as de l'espace !
 jor_hlpme_011 = Je suis pas ta baby-sitter !
 jor_hlpme_012 = Suis le programme, pilote !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 ms_fltr_008a = 9
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 ms_roo3101 = Je suis touché ! Je m'éjecte !
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 ms_win2110 = On a tout raté, les gars. On rentre au Reliant.
+# Traduit de l'anglais : la VF n'a pas cette réplique.
 ms_win41108 = Voilà ce que j'aime entendre.

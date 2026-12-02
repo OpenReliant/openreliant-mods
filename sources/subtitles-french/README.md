@@ -21,7 +21,8 @@ the official French version of each line.
    Whisper misheard where the sense and the sound settle them. The wording stays the dub's, even
    where it differs from the English.
 4. **The gaps.** The French release has no recording of 75 lines, and has 80 others as empty
-   recordings (all of Claymore's, among them). Their text is translated from the English subtitle.
+   recordings (all of Claymore's, among them). Their text is translated from the English subtitle,
+   and a comment above each one in `subtitles.txt`, "Traduit de l'anglais", says which gap it fills.
 5. **The file.** [`tools/build.py`](tools/build.py) puts the lines in the English mod's order and
    splits a line longer than 110 characters, as the English mod does.
 
