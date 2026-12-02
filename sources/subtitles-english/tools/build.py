@@ -76,6 +76,8 @@ per_line = {
     "chn_res_009": (r"Avatar!", "Amateur!", "whisper, and the twin line ip_res_004"),
     "arbtnt_010": (r"Alliance, come!", "Alliance scum!", "whisper, and the twin line chntnt_011"),
     "fredth_001": (r"^I can shake him! I can shake him!", "I can't shake him! I can't shake him!", "the twin lines of the other pilots"),
+    "ms2_prow_002": (r"We've been pushed!", "We've been ambushed!", "heard by ear (b0nk)"),
+    "plck_008": (r"^They've got luck!", "They've got lock!", "heard by ear (b0nk), and the twin line plck_006"),
     "chndth_007": (r"^He's got luck on him! He's got luck!", "He's got a lock on me! He's got a lock!", "whisper, and the twin line fravdth_007"),
     "enq_status_012": (r"^Flight damage", "Slight damage", "whisper, and the twin line jor_status_008"),
     "moo_w4003": (r"^Math,", "Man,", "whisper: man"),
@@ -108,7 +110,7 @@ for k, sp, t in rows:
     texts[low] = (sp, new)
 
 # Lines left as they are, for someone to check by ear.
-doubt = re.compile(r"try and eject|Wolf Wing|Torx|Alpha Vita|El Madrito|Cool-Off|Kurok|Kirak|Camel One|nandy|whole range|Allianceville|heat-ace|\\bEmma\\b|Lokis|hit the bullet off|AHHHH|Callow Wing|Do not win|A lion speaks|feeling plane|One, two, three, four\\.|You're the one for me|That's the man I am|ferry ex-coms|It's right at 45th|We've been pushed|RUN STUPIDOS|DESTRUISER|HIT TO THE ALLIANCE|Back to the Alliance! I know|I love you! You were bad")
+doubt = re.compile(r"try and eject|Wolf Wing|Torx|Alpha Vita|El Madrito|Cool-Off|Kurok|Kirak|Camel One|nandy|whole range|Allianceville|heat-ace|\\bEmma\\b|Lokis|hit the bullet off|AHHHH|Callow Wing|Do not win|A lion speaks|feeling plane|One, two, three, four\\.|You're the one for me|That's the man I am|ferry ex-coms|It's right at 45th|RUN STUPIDOS|DESTRUISER|HIT TO THE ALLIANCE|Back to the Alliance! I know|I love you! You were bad")
 flagged = [(k, sp, t) for k, (sp, t) in texts.items() if doubt.search(t)]
 
 WIDTH = 110  # about two lines of the display
