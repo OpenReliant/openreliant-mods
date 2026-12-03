@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240">
+<defs>
+<radialGradient id="sky" cx="50%" cy="40%" r="80%"><stop offset="0" stop-color="#1a2440"/><stop offset="1" stop-color="#04060c"/></radialGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter>
+</defs>
+<rect width="320" height="240" fill="url(#sky)"/>
+<g fill="#ffffff">
+<circle cx="26" cy="30" r="0.9" opacity="0.7"/><circle cx="70" cy="64" r="0.6" opacity="0.5"/>
+<circle cx="118" cy="20" r="1.1" opacity="0.8"/><circle cx="286" cy="26" r="0.9" opacity="0.7"/>
+<circle cx="300" cy="96" r="0.6" opacity="0.5"/><circle cx="246" cy="58" r="0.8" opacity="0.6"/>
+<circle cx="20" cy="118" r="0.7" opacity="0.5"/><circle cx="196" cy="34" r="0.7" opacity="0.6"/>
+</g>
+<!-- The language of the text. -->
+<text x="160" y="44" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="24" letter-spacing="5" fill="#ffc38a">FRANÇAIS</text>
+<!-- A voice on the radio: a wave of bars. -->
+<g stroke="#ff8a3c" stroke-width="5" stroke-linecap="round" filter="url(#glow)" opacity="0.5">
+<path d="M88,100 V112 M102,88 V124 M116,74 V138 M130,92 V120 M144,62 V150 M158,84 V128 M172,70 V142 M186,94 V118 M200,80 V132 M214,96 V116 M228,102 V110"/>
+</g>
+<g stroke="#ffc38a" stroke-width="3" stroke-linecap="round">
+<path d="M88,100 V112 M102,88 V124 M116,74 V138 M130,92 V120 M144,62 V150 M158,84 V128 M172,70 V142 M186,94 V118 M200,80 V132 M214,96 V116 M228,102 V110"/>
+</g>
+<!-- The subtitle beneath it: a name, then two lines of words. -->
+<rect x="34" y="172" width="252" height="50" rx="6" fill="#000000" opacity="0.45"/>
+<g stroke-linecap="round" stroke-width="6">
+<path d="M50,188 H86" stroke="#ff8a3c"/>
+<path d="M96,188 H130 M140,188 H196 M206,188 H232 M242,188 H270" stroke="#f2e6d8"/>
+<path d="M74,206 H118 M128,206 H150 M160,206 H214 M224,206 H246" stroke="#f2e6d8"/>
+</g>
+</svg>
