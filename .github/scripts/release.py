@@ -125,9 +125,22 @@ def links(mod: Mod, tag: str) -> str:
     return f"[Mod page]({page}) · [Release notes]({release})"
 
 
+# The most characters Discord takes in a message.
+MESSAGE_LIMIT = 2000
+
+
+def message(text: str, footer: str) -> str:
+    """`text` then `footer` on its own line, `text` cut short with … so that the whole fits in a
+    Discord message, whatever the footer's length."""
+    room = MESSAGE_LIMIT - len(footer) - 1
+    if len(text) > room:
+        text = text[:max(room - 1, 0)].rstrip() + "…"
+    return f"{text}\n{footer}"
+
+
 def announce(mod: Mod, webhook: str) -> None:
     """Post the mod's page and release notes once GitHub has the files."""
-    status, _ = send(webhook, {"content": f"**{mod.name} {mod.version}**\n{links(mod, mod.tag)}"})
+    status, _ = send(webhook, {"content": message(f"**{mod.name} {mod.version}**", links(mod, mod.tag))})
     if status != 200:
         print(f"::warning::Could not post {mod.tag} to Discord (HTTP {status}).", file=sys.stderr)
 
@@ -196,12 +209,12 @@ def to_forum(mod: Mod, releases: list[dict], webhook: str) -> None:
     thread = next((found.group(1) for release in own if (found := THREAD.search(release["notes"]))), None)
     if thread:
         changed = "\n".join(listed_changes(newest["notes"]))
-        status, answer = send(webhook, {"content": f"**{newest['title']}**\n{changed}"[:1900] + f"\n{links(mod, newest['tag'])}"}, thread)
+        status, answer = send(webhook, {"content": message(f"**{newest['title']}**\n{changed}", links(mod, newest['tag']))}, thread)
         if status != 200 and answer.get("code") != UNKNOWN_CHANNEL:
             print(f"::warning::Could not post {newest['tag']} to its forum post (HTTP {status}).", file=sys.stderr)
             return
     if not thread or status != 200:
-        content = f"**{newest['title']}**\n{mod.description}"[:1900] + f"\n{links(mod, newest['tag'])}"
+        content = message(f"**{newest['title']}**\n{mod.description}", links(mod, newest['tag']))
         status, answer = send(webhook, {"thread_name": mod.name[:100], "applied_tags": [tag_of(mod)], "content": content})
         if status != 200:
             print(f"::warning::Could not open a forum post for {newest['tag']} (HTTP {status}).", file=sys.stderr)
