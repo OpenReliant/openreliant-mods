@@ -10,6 +10,7 @@ forum behind DISCORD_MOD_FORUM_WEBHOOK if that's set.
 the sltool to run; sltool on the PATH by default.
 """
 
+import http.client
 import json
 import os
 import pathlib
@@ -93,7 +94,8 @@ def notes(mod) -> str:
 
 def send(webhook: str, payload: dict, thread: str | None = None) -> tuple[int, dict]:
     """Post `payload` to a Discord webhook, into the forum post `thread` when given: the HTTP status
-    and Discord's answer, the message posted when it's 200; 0 when Discord can't be reached."""
+    and Discord's answer, the message posted when it's 200; 0 when Discord can't be reached or its
+    answer can't be read, so that Discord never stops the release job."""
     query = {"wait": "true"} | ({"thread_id": thread} if thread else {})
     request = urllib.request.Request(
         f"{webhook}?{urllib.parse.urlencode(query)}",
@@ -108,13 +110,15 @@ def send(webhook: str, payload: dict, thread: str | None = None) -> tuple[int, d
             with error:
                 try:
                     answer = json.load(error)
-                except ValueError:
+                except (OSError, ValueError, http.client.HTTPException):
                     answer = {}
                 if error.code != 429 or attempt == 3:
                     return error.code, answer
                 delay = float(error.headers.get("Retry-After", "1"))
             time.sleep(delay)
-        except (urllib.error.URLError, TimeoutError):
+        # A connection dropped while the answer is read: OSError (URLError and TimeoutError among
+        # them), IncompleteRead (an HTTPException) or a truncated JSON (ValueError).
+        except (OSError, ValueError, http.client.HTTPException):
             return 0, {}
     return 0, {}
 
