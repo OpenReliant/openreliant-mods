@@ -9,3 +9,6 @@ dist/
 site/
 __pycache__/
 .openreliant/
+
+# The ESA/Hubble pictures that hd-nebulae is made from.
+sources/hd-nebulae/download/
