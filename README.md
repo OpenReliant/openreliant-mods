@@ -188,7 +188,12 @@ A mod's version is the `Version` in its `mod.ini`. To release it, raise the vers
 2. publishes the release `<mod>-v<version>`, such as `viper-v1.0`, with both files attached and
    the commits that changed the mod since its last release as its notes;
 3. posts the new release to `#mod-releases` if `DISCORD_MOD_RELEASES_WEBHOOK` is set in the
-   repository's Actions secrets. The post links to the mod's page and release notes;
+   repository's Actions secrets. The post links to the mod's page and release notes. If
+   `DISCORD_MOD_FORUM_WEBHOOK` is set too, each mod has its own post in `#mod-discussions`: its
+   first release opens it, and its later releases are posted in it. The post's ID is kept in a
+   hidden comment at the end of the release's notes. A mod whose newest release isn't in its post
+   yet, such as one released before the secret was set, or while Discord was down, is posted on the
+   next run;
 4. rebuilds the [site](https://mods.openreliant.space/): the mods by category, and
    [the updates](https://mods.openreliant.space/updates/), every release with what
    changed in it, newest first.
