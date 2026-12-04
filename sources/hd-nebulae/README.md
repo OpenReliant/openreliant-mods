@@ -61,3 +61,23 @@ done
 magick strip1.png strip2.png strip3.png strip4.png strip5.png strip6.png strip7.png +append mod.png
 rm strip?.png
 ```
+
+## Screenshots
+
+`screenshots/neb01.jpg` to `screenshots/neb07.jpg` show each texture in its example mission from
+the table, taken with `openreliant`'s headless screenshot at 1600x900:
+
+```bash
+openreliant <game> --mission 24 --skip-launch --view 2 --no-sound --watch 6 --watch-from 6,0,0 \
+    --screenshot neb05.png --size 1600x900 --screenshot-ticks 30
+```
+
+| Texture | Mission | `--watch` | `--watch-from` |
+|---|---|---|---|
+| `neb01` | 18 | `uk_reliant` | `6,0,0` |
+| `neb02` | 83 | `1` | `40,0,0` |
+| `neb03` | 10 | `6` | `0,0,6` |
+| `neb04` | 8 | `5` | `40,0,0` |
+| `neb05` | 24 | `6` | `6,0,0` |
+| `neb06` | 23 | `6` | `6,0,0` |
+| `neb07` | 1 | `6` | `0,0,6` |
