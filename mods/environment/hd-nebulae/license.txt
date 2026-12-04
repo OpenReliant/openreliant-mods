@@ -1,0 +1,28 @@
+HD Nebulae, a mod for OpenReliant
+=================================
+
+The textures (neb01.png to neb07.png) and the thumbnail (mod.png), made from them, are made by
+OpenReliant from ESA/Hubble pictures, which ESA/Hubble shares under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). They are shared under the same licence. Each is
+framed to lie as the game's nebula it replaces does, and faded to black toward its edges. Credit
+each one as its picture is credited:
+
+- neb01, Sharpless 2-106: heic1118a, NASA & ESA
+- neb02, the Omega Nebula (M17): heic0305a, European Space Agency, NASA, and J. Hester (Arizona
+  State University)
+- neb03, the Antennae Galaxies: potw1345a, ESA/Hubble & NASA
+- neb04, the Crab Nebula: heic0515a, NASA, ESA and Allison Loll/Jeff Hester (Arizona State
+  University). Acknowledgement: Davide De Martin (ESA/Hubble)
+- neb05, N159 in the Large Magellanic Cloud: potw1636a, ESA/Hubble & NASA
+- neb06, NGC 4414: potw2444a, ESA/Hubble & NASA, O. Graur, S. W. Jha, A. Filippenko
+- neb07, the Pillars of Creation: heic1501a, NASA, ESA/Hubble and the Hubble Heritage Team
+
+The pictures are at https://esahubble.org/images/<id>/.
+
+The stars were removed from all but neb03 and neb06 with StarNet v1 by Nikita Misiura
+(https://github.com/nekitmm/starnet).
+
+mod.ini and the scripts that make the textures (sources/hd-nebulae) are OpenReliant's, under the
+Mozilla Public License 2.0.
+
+The mod is free, and needs your own copy of StarLancer.
