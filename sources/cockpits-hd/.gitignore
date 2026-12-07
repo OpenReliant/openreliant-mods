@@ -1,0 +1,7 @@
+# Made by the build, or taken from the game: never kept here.
+build/
+inputs/
+__pycache__/
+PredHD_*.png
+*.shp
+panels.json

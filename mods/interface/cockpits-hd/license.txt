@@ -1,0 +1,13 @@
+Cockpits HD, by Zabk
+
+Live screens in the twelve player cockpits. The scripts and shaders (*.luau, *.glsl) are under the
+Mozilla Public License 2.0.
+
+The cockpits' models (*.shp) are the game's own with the screens added. The screens draw the game's
+HUD art, gathered in atlases (PredHD_*.png). The cockpits' textures are the game's own, upscaled
+four times with Real-ESRGAN (BSD 3-Clause, https://github.com/xinntao/Real-ESRGAN). The tools that
+make them from the player's game files are in sources/cockpits-hd.
+
+StarLancer's models, textures and HUD art, which these are made from, remain with their rights
+holders. This mod grants no rights on their behalf. It is independent fan work for StarLancer,
+compatible with OpenReliant.
